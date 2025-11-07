@@ -1,12 +1,88 @@
 <!doctype html>
-<html lang="zh">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AgentRL</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgentRL</title>
+  <meta
+    name="description"
+    content="AgentRL: Scaling Agentic Reinforcement Learning with a Multi-Turn, Multi-Task Framework"
+  />
+</head>
+
+<body class="bg-slate-950 text-slate-50 antialiased">
+  <div class="relative isolate overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <div class="pointer-events-none absolute inset-x-0 top-0 h-48 bg-[radial-gradient(circle,_rgba(255,255,255,0.08),_transparent_60%)]"></div>
+    <div class="mx-auto max-w-5xl px-6 py-14 lg:px-10 lg:py-20">
+      <header class="mb-14 space-y-8">
+        <div class="space-y-4">
+          <p class="text-sm font-semibold text-slate-300" data-i18n-key="tagline">
+            Multi-turn · Multi-task Agentic RL
+          </p>
+          <h1 class="text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+            AgentRL: Scaling Agentic Reinforcement Learning with a Multi-Turn, Multi-Task Framework
+          </h1>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a
+            class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-900 transition hover:bg-slate-100"
+            href="https://arxiv.org/abs/2510.04206"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src="./src/assets/arxiv-logomark-small.svg" alt="arXiv" class="h-4 w-4" />
+            <span data-i18n-key="ctaArxiv">Read Paper</span>
+          </a>
+          <a
+            class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:border-white/40 hover:bg-white/10"
+            href="https://github.com/THUDM/AgentRL"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src="./src/assets/github-mark-white.svg" alt="GitHub" class="h-4 w-4" />
+            <span data-i18n-key="ctaGithub">Open-Source Project</span>
+          </a>
+        </div>
+        <p class="max-w-3xl text-base leading-relaxed text-slate-200" data-i18n-key="intro">
+          Recent advances in large language models (LLMs) have sparked growing interest in building generalist agents
+          that can
+          learn through online interactions. However, applying reinforcement learning (RL) to train LLM agents in
+          multi-turn,
+          multi-task settings remains challenging due to lack of scalable infrastructure and stable training algorithms.
+          In this
+          work, we present the AgentRL framework for scalable multi-turn, multi-task agentic RL training. On the
+          infrastructure
+          side, AgentRL features a fully-asynchronous generation-training pipeline for efficient multi-turn RL. To
+          support
+          heterogeneous environment development in multi-task RL, we design a unified function-call based API interface,
+          containerized environment development, and a centralized controller. On the algorithm side, we propose
+          cross-policy
+          sampling to encourage model exploration in multi-turn settings and task advantage normalization to stabilize
+          multi-task
+          training. Experiments show that AgentRL, trained on open LLMs across five agentic tasks, significantly
+          outperforms
+          GPT-5, Clause-Sonnet-4, DeepSeek-R1, and other open-source LLM agents. Multi-task training with AgentRL
+          matches the
+          best results among all task-specific models. AgentRL is open-sourced at this https URL. The algorithm and
+          framework are
+          adopted in building AutoGLM.
+        </p>
+      </header>
+    </div>
+  </div>
+
+  <footer class="px-6 pb-10 text-center text-xs text-slate-400">
+    <a
+      id="icp-number"
+      class="mt-3 inline-block text-slate-500 hover:text-indigo-200"
+      href="https://beian.miit.gov.cn/"
+      target="_blank"
+      rel="noreferrer"
+    ></a>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
 </html>
